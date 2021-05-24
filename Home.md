@@ -1,1 +1,1 @@
-Welcome to the webStudy wiki!
+웹스터디 내용을 기록한 위키입니다.
